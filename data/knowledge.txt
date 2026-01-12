@@ -1,0 +1,15 @@
+Machine learning is a branch of artificial intelligence that enables systems to learn from data.
+
+Supervised learning uses labeled datasets to train models.
+
+Unsupervised learning works with unlabeled data to find hidden patterns.
+
+Neural networks consist of layers: input layer, hidden layers, and output layer.
+
+Backpropagation is a method used to adjust the weights of a neural network.
+
+Overfitting happens when a model memorizes training data instead of generalizing.
+
+Gradient descent is an optimization algorithm used to minimize loss.
+
+Classification predicts categories, regression predicts continuous values.
